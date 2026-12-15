@@ -1,0 +1,693 @@
+{
+ "dataset": "pc59",
+ "source": "PASCAL VOC2012 Annotation Guidelines (verbatim, via context_voc2012.json) for the 19 classes whose name is a VOC 2012 class; WordNet 3.0 (Princeton, via nltk 3.10.4) for the other 40 classes",
+ "note": "PASCAL-Context publishes no class definitions. VOC-named classes use the VOC guideline verbatim ('table' is not VOC 'diningtable', which counts objects on the table as table; PC-59 labels them separately, so 'table' uses WordNet). Other classes: name -> noun base form (wn.morphy; shelves -> shelf); WordNet noun senses are scanned in WordNet order (most frequent first) and a sense is kept if it is a physical entity (physical_entity.n.01 among its ancestors) and not a person (person.n.01 not among its ancestors), up to the first 4 such senses (= the number of candidates per class, each sense gets at least one); 'definition' is the list of the verbatim glosses of the kept senses in WordNet order, and senses[<class>] gives their synset ids in the same order (VOC classes: the guideline string, senses = ['voc_guideline']). No sense is chosen by hand; no train or val statistics are used.",
+ "classes": [
+  {
+   "name": "aeroplane",
+   "definition": "Includes gliders but not hang gliders or helicopters"
+  },
+  {
+   "name": "bag",
+   "definition": [
+    "a flexible container with a single opening",
+    "a place that the runner must touch before scoring",
+    "a container used for carrying money and small personal items or accessories (especially by women)",
+    "a portable rectangular container for carrying clothes"
+   ]
+  },
+  {
+   "name": "bed",
+   "definition": [
+    "a piece of furniture that provides a place to sleep",
+    "a plot of ground in which plants are growing",
+    "a depression forming the ground under a body of water",
+    "(geology) a stratum of rock (especially sedimentary rock)"
+   ]
+  },
+  {
+   "name": "bedclothes",
+   "definition": [
+    "coverings that are used on a bed"
+   ]
+  },
+  {
+   "name": "bench",
+   "definition": [
+    "a long seat for more than one person",
+    "a level shelf of land interrupting a declivity (with steep slopes above and below)",
+    "a strong worktable for a carpenter or mechanic",
+    "(law) the seat for judges in a courtroom"
+   ]
+  },
+  {
+   "name": "bicycle",
+   "definition": "Includes tricycles, unicycles"
+  },
+  {
+   "name": "bird",
+   "definition": "All birds"
+  },
+  {
+   "name": "boat",
+   "definition": "Ships, rowing boats, pedaloes but not jet skis"
+  },
+  {
+   "name": "book",
+   "definition": [
+    "a written work or composition that has been published (printed on pages bound together)",
+    "physical objects consisting of a number of pages bound together",
+    "a number of sheets (ticket or stamps etc.) bound together on one edge"
+   ]
+  },
+  {
+   "name": "bottle",
+   "definition": "Plastic, glass or feeding bottles"
+  },
+  {
+   "name": "building",
+   "definition": [
+    "a structure that has a roof and walls and stands more or less permanently in one place"
+   ]
+  },
+  {
+   "name": "bus",
+   "definition": "Includes minibus but not trams"
+  },
+  {
+   "name": "cabinet",
+   "definition": [
+    "a piece of furniture resembling a cupboard with doors and shelves and drawers; for storage or display",
+    "a storage compartment for clothes and valuables; usually it has a lock",
+    "housing for electronic instruments, as radio or television"
+   ]
+  },
+  {
+   "name": "car",
+   "definition": "Includes cars, vans, large family cars for 6-8 people etc. Excludes go-carts, tractors, emergency vehicles, lorries/trucks etc. Do not label where only the vehicle interior is shown. Include toys that look just like real cars, but not 'cartoony' toys."
+  },
+  {
+   "name": "cat",
+   "definition": "Domestic cats (not lions etc.)"
+  },
+  {
+   "name": "ceiling",
+   "definition": [
+    "the overhead upper surface of a covered space"
+   ]
+  },
+  {
+   "name": "chair",
+   "definition": "Includes armchairs, deckchairs but not stools or benches. Excludes seats in buses, cars etc. Excludes wheelchairs."
+  },
+  {
+   "name": "cloth",
+   "definition": [
+    "artifact made by weaving or felting or knitting or crocheting natural or synthetic fibers"
+   ]
+  },
+  {
+   "name": "computer",
+   "definition": [
+    "a machine for performing calculations automatically"
+   ]
+  },
+  {
+   "name": "cow",
+   "definition": "All cows"
+  },
+  {
+   "name": "cup",
+   "definition": [
+    "a small open container usually used for drinking; usually has a handle",
+    "cup-shaped plant organ",
+    "a punch served in a pitcher instead of a punch bowl",
+    "the hole (or metal container in the hole) on a golf green"
+   ]
+  },
+  {
+   "name": "curtain",
+   "definition": [
+    "hanging cloth used as a blind (especially for a window)",
+    "any barrier to communication or vision"
+   ]
+  },
+  {
+   "name": "dog",
+   "definition": "Domestic dogs (not wolves etc.)"
+  },
+  {
+   "name": "door",
+   "definition": [
+    "a swinging or sliding barrier that will close the entrance to a room or building or vehicle",
+    "the entrance (the space in a wall) through which you enter or leave a room or building; the space that a door can close",
+    "a structure where people live or work (usually ordered along a street or road)",
+    "a room that is entered via a door"
+   ]
+  },
+  {
+   "name": "fence",
+   "definition": [
+    "a barrier that serves to enclose an area"
+   ]
+  },
+  {
+   "name": "floor",
+   "definition": [
+    "the inside lower horizontal surface (as of a room, hallway, tent, or other structure)",
+    "a structure consisting of a room or set of rooms at a single position along a vertical scale",
+    "the ground on which people and animals move about",
+    "the bottom surface of any lake or other body of water"
+   ]
+  },
+  {
+   "name": "flower",
+   "definition": [
+    "a plant cultivated for its blooms or blossoms",
+    "reproductive organ of angiosperm plants especially one having showy or colorful parts"
+   ]
+  },
+  {
+   "name": "food",
+   "definition": [
+    "any substance that can be metabolized by an animal to give energy and build tissue",
+    "any solid substance (as opposed to liquid) that is used as a source of nourishment"
+   ]
+  },
+  {
+   "name": "grass",
+   "definition": [
+    "narrow-leaved green herbage: grown as lawns; used as pasture for grazing animals; cut and dried as hay",
+    "bulky food like grass or hay for browsing or grazing horses or cattle",
+    "street names for marijuana"
+   ]
+  },
+  {
+   "name": "ground",
+   "definition": [
+    "the solid part of the earth's surface",
+    "the loose soft material that makes up a large part of the land surface",
+    "a position to be won or defended in battle (or as if in battle)",
+    "material in the top layer of the surface of the earth in which plants can grow (especially with reference to its quality or use)"
+   ]
+  },
+  {
+   "name": "horse",
+   "definition": "Includes ponies, donkeys, mules etc."
+  },
+  {
+   "name": "keyboard",
+   "definition": [
+    "device consisting of a set of keys on a piano or organ or typewriter or typesetting machine or computer or the like",
+    "holder consisting of an arrangement of hooks on which keys or locks can be hung"
+   ]
+  },
+  {
+   "name": "light",
+   "definition": [
+    "(physics) electromagnetic radiation that can produce a visual sensation",
+    "any device serving as a source of illumination",
+    "an illuminated area",
+    "a device for lighting or igniting fuel or charges or fires"
+   ]
+  },
+  {
+   "name": "motorbike",
+   "definition": "Includes mopeds, scooters, sidecars"
+  },
+  {
+   "name": "mountain",
+   "definition": [
+    "a land mass that projects well above its surroundings; higher than a hill"
+   ]
+  },
+  {
+   "name": "mouse",
+   "definition": [
+    "any of numerous small rodents typically resembling diminutive rats having pointed snouts and small ears on elongated bodies with slender usually hairless tails",
+    "a hand-operated electronic device that controls the coordinates of a cursor on your computer screen as you move it around on a pad; on the bottom of the device is a ball that rolls on the surface of the pad"
+   ]
+  },
+  {
+   "name": "person",
+   "definition": "Includes babies, faces (i.e. truncated people)"
+  },
+  {
+   "name": "plate",
+   "definition": [
+    "(baseball) base consisting of a rubber slab where the batter stands; it must be touched by a base runner in order to score",
+    "a sheet of metal or wood or glass or plastic",
+    "a full-page illustration (usually on slick paper)",
+    "dish on which food is served or from which food is eaten"
+   ]
+  },
+  {
+   "name": "platform",
+   "definition": [
+    "a raised horizontal surface",
+    "the combination of a particular computer and a particular operating system",
+    "any military structure or vehicle bearing weapons",
+    "a woman's shoe with a very high thick sole"
+   ]
+  },
+  {
+   "name": "pottedplant",
+   "definition": "Indoor plants excluding flowers in vases, or outdoor plants clearly in a pot."
+  },
+  {
+   "name": "road",
+   "definition": [
+    "an open way (generally public) for travel or transportation"
+   ]
+  },
+  {
+   "name": "rock",
+   "definition": [
+    "a lump or mass of hard consolidated mineral matter",
+    "material consisting of the aggregate of minerals like those making up the Earth's crust",
+    "hard bright-colored stick candy (typically flavored with peppermint)"
+   ]
+  },
+  {
+   "name": "sheep",
+   "definition": "Sheep, not goats"
+  },
+  {
+   "name": "shelves",
+   "definition": [
+    "a support that consists of a horizontal surface for holding objects",
+    "a projecting ridge on a mountain or submerged under water"
+   ]
+  },
+  {
+   "name": "sidewalk",
+   "definition": [
+    "walk consisting of a paved area for pedestrians; usually beside a street or roadway"
+   ]
+  },
+  {
+   "name": "sign",
+   "definition": [
+    "structure displaying a board on which advertisements can be posted",
+    "(astrology) one of 12 equal areas into which the zodiac is divided"
+   ]
+  },
+  {
+   "name": "sky",
+   "definition": [
+    "the atmosphere and outer space as viewed from the earth"
+   ]
+  },
+  {
+   "name": "snow",
+   "definition": [
+    "precipitation falling from clouds in the form of ice crystals",
+    "a layer of snowflakes (white crystals of frozen water) covering the ground",
+    "street names for cocaine"
+   ]
+  },
+  {
+   "name": "sofa",
+   "definition": "Excludes sofas made up as sofa-beds"
+  },
+  {
+   "name": "table",
+   "definition": [
+    "a piece of furniture having a smooth flat top that is usually supported by one or more vertical legs",
+    "a piece of furniture with tableware for a meal laid out on it",
+    "flat tableland with steep edges",
+    "food or meals in general"
+   ]
+  },
+  {
+   "name": "track",
+   "definition": [
+    "a line or route along which something travels or moves",
+    "a pair of parallel rails providing a runway for wheels",
+    "a course over which races are run",
+    "(computer science) one of the circular magnetic paths on a magnetic disk that serve as a guide for writing and reading data"
+   ]
+  },
+  {
+   "name": "train",
+   "definition": "Includes train carriages, excludes trams"
+  },
+  {
+   "name": "tree",
+   "definition": [
+    "a tall perennial woody plant having a main trunk and branches forming a distinct elevated crown; includes both gymnosperms and angiosperms"
+   ]
+  },
+  {
+   "name": "truck",
+   "definition": [
+    "an automotive vehicle suitable for hauling",
+    "a handcart that has a frame with two low wheels and a ledge at the bottom and handles at the top; used to move crates or other heavy objects"
+   ]
+  },
+  {
+   "name": "tvmonitor",
+   "definition": "Standalone screens (not laptops), not advertising displays"
+  },
+  {
+   "name": "wall",
+   "definition": [
+    "an architectural partition with a height and length greater than its thickness; used to divide or enclose an area or to support another structure",
+    "anything that suggests a wall in structure or function or effect",
+    "(anatomy) a layer (a lining or membrane) that encloses a structure",
+    "a vertical (or almost vertical) smooth rock face (as of a cave or mountain)"
+   ]
+  },
+  {
+   "name": "water",
+   "definition": [
+    "binary compound that occurs at room temperature as a clear colorless odorless tasteless liquid; freezes into ice below 0 degrees centigrade and boils above 100 degrees centigrade; widely used as a solvent",
+    "the part of the earth's surface covered with water (such as a river or lake or ocean)",
+    "once thought to be one of four elements composing the universe (Empedocles)",
+    "a facility that provides a source of water"
+   ]
+  },
+  {
+   "name": "window",
+   "definition": [
+    "a framework of wood or metal that contains a glass windowpane and is built into a wall or roof to admit light or air",
+    "a transparent opening in a vehicle that allow vision out of the sides or back; usually is capable of being opened",
+    "a transparent panel (as of an envelope) inserted in an otherwise opaque material",
+    "an opening that resembles a window in appearance or function"
+   ]
+  },
+  {
+   "name": "wood",
+   "definition": [
+    "the hard fibrous lignified substance under the bark of trees",
+    "any wind instrument other than the brass instruments",
+    "a golf club with a long shaft used to hit long shots; originally made with a wooden head"
+   ]
+  }
+ ],
+ "senses": {
+  "aeroplane": [
+   "voc_guideline"
+  ],
+  "bag": [
+   "bag.n.01",
+   "base.n.03",
+   "bag.n.04",
+   "bag.n.06"
+  ],
+  "bed": [
+   "bed.n.01",
+   "bed.n.02",
+   "bed.n.03",
+   "bed.n.04"
+  ],
+  "bedclothes": [
+   "bedclothes.n.01"
+  ],
+  "bench": [
+   "bench.n.01",
+   "terrace.n.02",
+   "workbench.n.01",
+   "bench.n.07"
+  ],
+  "bicycle": [
+   "voc_guideline"
+  ],
+  "bird": [
+   "voc_guideline"
+  ],
+  "boat": [
+   "voc_guideline"
+  ],
+  "book": [
+   "book.n.01",
+   "book.n.02",
+   "book.n.11"
+  ],
+  "bottle": [
+   "voc_guideline"
+  ],
+  "building": [
+   "building.n.01"
+  ],
+  "bus": [
+   "voc_guideline"
+  ],
+  "cabinet": [
+   "cabinet.n.01",
+   "cabinet.n.03",
+   "cabinet.n.04"
+  ],
+  "car": [
+   "voc_guideline"
+  ],
+  "cat": [
+   "voc_guideline"
+  ],
+  "ceiling": [
+   "ceiling.n.01"
+  ],
+  "chair": [
+   "voc_guideline"
+  ],
+  "cloth": [
+   "fabric.n.01"
+  ],
+  "computer": [
+   "computer.n.01"
+  ],
+  "cow": [
+   "voc_guideline"
+  ],
+  "cup": [
+   "cup.n.01",
+   "cup.n.05",
+   "cup.n.06",
+   "cup.n.07"
+  ],
+  "curtain": [
+   "curtain.n.01",
+   "curtain.n.02"
+  ],
+  "dog": [
+   "voc_guideline"
+  ],
+  "door": [
+   "door.n.01",
+   "doorway.n.01",
+   "door.n.04",
+   "door.n.05"
+  ],
+  "fence": [
+   "fence.n.01"
+  ],
+  "floor": [
+   "floor.n.01",
+   "floor.n.02",
+   "floor.n.04",
+   "floor.n.05"
+  ],
+  "flower": [
+   "flower.n.01",
+   "flower.n.02"
+  ],
+  "food": [
+   "food.n.01",
+   "food.n.02"
+  ],
+  "grass": [
+   "grass.n.01",
+   "eatage.n.01",
+   "pot.n.09"
+  ],
+  "ground": [
+   "land.n.04",
+   "earth.n.02",
+   "ground.n.05",
+   "land.n.02"
+  ],
+  "horse": [
+   "voc_guideline"
+  ],
+  "keyboard": [
+   "keyboard.n.01",
+   "keyboard.n.02"
+  ],
+  "light": [
+   "light.n.01",
+   "light.n.02",
+   "light.n.05",
+   "lighter.n.02"
+  ],
+  "motorbike": [
+   "voc_guideline"
+  ],
+  "mountain": [
+   "mountain.n.01"
+  ],
+  "mouse": [
+   "mouse.n.01",
+   "mouse.n.04"
+  ],
+  "person": [
+   "voc_guideline"
+  ],
+  "plate": [
+   "home_plate.n.01",
+   "plate.n.02",
+   "plate.n.03",
+   "plate.n.04"
+  ],
+  "platform": [
+   "platform.n.01",
+   "platform.n.03",
+   "platform.n.04",
+   "chopine.n.01"
+  ],
+  "pottedplant": [
+   "voc_guideline"
+  ],
+  "road": [
+   "road.n.01"
+  ],
+  "rock": [
+   "rock.n.01",
+   "rock.n.02",
+   "rock_candy.n.01"
+  ],
+  "sheep": [
+   "voc_guideline"
+  ],
+  "shelves": [
+   "shelf.n.01",
+   "ledge.n.01"
+  ],
+  "sidewalk": [
+   "sidewalk.n.01"
+  ],
+  "sign": [
+   "signboard.n.01",
+   "sign_of_the_zodiac.n.01"
+  ],
+  "sky": [
+   "sky.n.01"
+  ],
+  "snow": [
+   "snow.n.01",
+   "snow.n.02",
+   "coke.n.03"
+  ],
+  "sofa": [
+   "voc_guideline"
+  ],
+  "table": [
+   "table.n.02",
+   "table.n.03",
+   "mesa.n.01",
+   "board.n.04"
+  ],
+  "track": [
+   "path.n.04",
+   "track.n.03",
+   "racetrack.n.01",
+   "track.n.07"
+  ],
+  "train": [
+   "voc_guideline"
+  ],
+  "tree": [
+   "tree.n.01"
+  ],
+  "truck": [
+   "truck.n.01",
+   "hand_truck.n.01"
+  ],
+  "tvmonitor": [
+   "voc_guideline"
+  ],
+  "wall": [
+   "wall.n.01",
+   "wall.n.02",
+   "wall.n.03",
+   "wall.n.05"
+  ],
+  "water": [
+   "water.n.01",
+   "body_of_water.n.01",
+   "water.n.03",
+   "water_system.n.02"
+  ],
+  "window": [
+   "window.n.01",
+   "window.n.02",
+   "window.n.03",
+   "window.n.04"
+  ],
+  "wood": [
+   "wood.n.01",
+   "woodwind.n.01",
+   "wood.n.08"
+  ]
+ },
+ "wordnet": {
+  "version": "3.0",
+  "nltk": "3.10.4",
+  "lemma": {
+   "bag": "bag",
+   "bed": "bed",
+   "bedclothes": "bedclothes",
+   "bench": "bench",
+   "book": "book",
+   "building": "building",
+   "cabinet": "cabinet",
+   "ceiling": "ceiling",
+   "cloth": "cloth",
+   "computer": "computer",
+   "cup": "cup",
+   "curtain": "curtain",
+   "door": "door",
+   "fence": "fence",
+   "floor": "floor",
+   "flower": "flower",
+   "food": "food",
+   "grass": "grass",
+   "ground": "ground",
+   "keyboard": "keyboard",
+   "light": "light",
+   "mountain": "mountain",
+   "mouse": "mouse",
+   "plate": "plate",
+   "platform": "platform",
+   "road": "road",
+   "rock": "rock",
+   "shelves": "shelf",
+   "sidewalk": "sidewalk",
+   "sign": "sign",
+   "sky": "sky",
+   "snow": "snow",
+   "table": "table",
+   "track": "track",
+   "tree": "tree",
+   "truck": "truck",
+   "wall": "wall",
+   "water": "water",
+   "window": "window",
+   "wood": "wood"
+  },
+  "filter": {
+   "keep_if_ancestor": "physical_entity.n.01",
+   "drop_if_ancestor": "person.n.01",
+   "max_senses": 4,
+   "order": "WordNet sense order"
+  },
+  "n_senses_hist": {
+   "1": 11,
+   "2": 8,
+   "3": 6,
+   "4": 15
+  }
+ },
+ "voc_context_file": "context_voc2012.json",
+ "voc_context_sha256": "36bed445242036157841df4a293f717cbc736c962db6091d92113bdd1b23dab5",
+ "created": "2026-11-23T10:59:25+07:00"
+}

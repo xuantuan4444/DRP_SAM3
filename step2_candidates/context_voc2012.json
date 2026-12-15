@@ -1,0 +1,87 @@
+{
+ "dataset": "voc2012",
+ "source": "PASCAL VOC2012 Annotation Guidelines, https://www.robots.ox.ac.uk/~vgg/projects/pascal/VOC/voc2012/guidelines.html",
+ "note": "Definitions are verbatim from the source; no train statistics. Source headings differ from name for: person ('People'), tvmonitor ('TV/monitor'), diningtable ('Dining table'), pottedplant ('Potted plant').",
+ "classes": [
+  {
+   "name": "aeroplane",
+   "definition": "Includes gliders but not hang gliders or helicopters"
+  },
+  {
+   "name": "bicycle",
+   "definition": "Includes tricycles, unicycles"
+  },
+  {
+   "name": "bird",
+   "definition": "All birds"
+  },
+  {
+   "name": "boat",
+   "definition": "Ships, rowing boats, pedaloes but not jet skis"
+  },
+  {
+   "name": "bottle",
+   "definition": "Plastic, glass or feeding bottles"
+  },
+  {
+   "name": "bus",
+   "definition": "Includes minibus but not trams"
+  },
+  {
+   "name": "car",
+   "definition": "Includes cars, vans, large family cars for 6-8 people etc. Excludes go-carts, tractors, emergency vehicles, lorries/trucks etc. Do not label where only the vehicle interior is shown. Include toys that look just like real cars, but not 'cartoony' toys."
+  },
+  {
+   "name": "cat",
+   "definition": "Domestic cats (not lions etc.)"
+  },
+  {
+   "name": "chair",
+   "definition": "Includes armchairs, deckchairs but not stools or benches. Excludes seats in buses, cars etc. Excludes wheelchairs."
+  },
+  {
+   "name": "cow",
+   "definition": "All cows"
+  },
+  {
+   "name": "diningtable",
+   "definition": "Only tables for eating at. Not coffee tables, desks, side tables or picnic benches"
+  },
+  {
+   "name": "dog",
+   "definition": "Domestic dogs (not wolves etc.)"
+  },
+  {
+   "name": "horse",
+   "definition": "Includes ponies, donkeys, mules etc."
+  },
+  {
+   "name": "motorbike",
+   "definition": "Includes mopeds, scooters, sidecars"
+  },
+  {
+   "name": "person",
+   "definition": "Includes babies, faces (i.e. truncated people)"
+  },
+  {
+   "name": "pottedplant",
+   "definition": "Indoor plants excluding flowers in vases, or outdoor plants clearly in a pot."
+  },
+  {
+   "name": "sheep",
+   "definition": "Sheep, not goats"
+  },
+  {
+   "name": "sofa",
+   "definition": "Excludes sofas made up as sofa-beds"
+  },
+  {
+   "name": "train",
+   "definition": "Includes train carriages, excludes trams"
+  },
+  {
+   "name": "tvmonitor",
+   "definition": "Standalone screens (not laptops), not advertising displays"
+  }
+ ]
+}

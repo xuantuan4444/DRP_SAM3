@@ -1,0 +1,4 @@
+# Step 2 only (local). The notebooks install what they need on Kaggle.
+google-genai==3.2.0
+python-dotenv==1.2.4
+nltk==3.10.4

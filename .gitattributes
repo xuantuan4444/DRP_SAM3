@@ -1,0 +1,2 @@
+# Several notebooks check the SHA-256 of these files: never convert their line endings.
+*.json -text

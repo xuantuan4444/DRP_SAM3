@@ -1,0 +1,26 @@
+# secrets
+.env
+*.env
+!.env.example
+
+# outputs, data, weights
+*.npz
+*.zip
+*.pt
+*.pth
+*.log
+llm_log_*.json
+new_*.json
+*_review.md
+outputs*/
+data/
+weights/
+
+# Python / editor
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv*/
+.vscode/
+.idea/

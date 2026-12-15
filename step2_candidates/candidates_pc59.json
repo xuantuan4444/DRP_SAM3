@@ -1,0 +1,1872 @@
+{
+ "dataset": "pc59",
+ "source": "PASCAL VOC2012 Annotation Guidelines (verbatim, via context_voc2012.json) for the 19 classes whose name is a VOC 2012 class; WordNet 3.0 (Princeton, via nltk 3.10.4) for the other 40 classes",
+ "model": "gemini-3.1-flash-lite",
+ "created": "2026-11-23T15:11:58+07:00",
+ "context_file": "context_pc59.json",
+ "context_sha256": "63b105c275f7f0bd62d1a432f516d7e32eea92f9e13fe89a284a9d15117ee639",
+ "n_candidates": 4,
+ "max_words": 2,
+ "n_api_calls": 3,
+ "sense_quota_rule": "4 phrases split evenly over the listed senses, each >= 1, earlier senses get the extra",
+ "generation": "v3 (23/11), frozen whatever passes the automatic checks. All versions were made before any SAM3 run. v1 (candidates_pc59_v1.json): VOC/City word rule, no dictionary check -> 236/236 one-word phrases, 20 glued compounds that are not dictionary words (e.g. schoolbus), bare modifiers (plastic for plastic bottle). v2 (candidates_pc59_v2.json): no single-word preference + dictionary check -> 236/236 two-word phrases, many padded (sleeping cat, liquid water). v3: the VOC/City word rule verbatim + the dictionary check and the compound rule",
+ "word_check": "every word in WordNet 3.0",
+ "classes": [
+  {
+   "name": "aeroplane",
+   "definition": "Includes gliders but not hang gliders or helicopters",
+   "candidates": [
+    "jetliner",
+    "glider",
+    "biplane",
+    "airliner"
+   ],
+   "senses": [
+    "voc_guideline",
+    "voc_guideline",
+    "voc_guideline",
+    "voc_guideline"
+   ],
+   "sense_index": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "raw_candidates": [
+    "jetliner",
+    "glider",
+    "biplane",
+    "airliner"
+   ],
+   "accepted_round": 0
+  },
+  {
+   "name": "bag",
+   "definition": [
+    "a flexible container with a single opening",
+    "a place that the runner must touch before scoring",
+    "a container used for carrying money and small personal items or accessories (especially by women)",
+    "a portable rectangular container for carrying clothes"
+   ],
+   "candidates": [
+    "handbag",
+    "base",
+    "purse",
+    "suitcase"
+   ],
+   "senses": [
+    "bag.n.01",
+    "base.n.03",
+    "bag.n.04",
+    "bag.n.06"
+   ],
+   "sense_index": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "raw_candidates": [
+    "handbag",
+    "base",
+    "purse",
+    "suitcase"
+   ],
+   "accepted_round": 0
+  },
+  {
+   "name": "bed",
+   "definition": [
+    "a piece of furniture that provides a place to sleep",
+    "a plot of ground in which plants are growing",
+    "a depression forming the ground under a body of water",
+    "(geology) a stratum of rock (especially sedimentary rock)"
+   ],
+   "candidates": [
+    "mattress",
+    "garden",
+    "seabed",
+    "stratum"
+   ],
+   "senses": [
+    "bed.n.01",
+    "bed.n.02",
+    "bed.n.03",
+    "bed.n.04"
+   ],
+   "sense_index": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "raw_candidates": [
+    "mattress",
+    "garden",
+    "seabed",
+    "stratum"
+   ],
+   "accepted_round": 0
+  },
+  {
+   "name": "bedclothes",
+   "definition": [
+    "coverings that are used on a bed"
+   ],
+   "candidates": [
+    "blanket",
+    "duvet",
+    "quilt",
+    "bed sheet"
+   ],
+   "senses": [
+    "bedclothes.n.01",
+    "bedclothes.n.01",
+    "bedclothes.n.01",
+    "bedclothes.n.01"
+   ],
+   "sense_index": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "raw_candidates": [
+    "blanket",
+    "duvet",
+    "quilt",
+    "bed sheet"
+   ],
+   "accepted_round": 1
+  },
+  {
+   "name": "bench",
+   "definition": [
+    "a long seat for more than one person",
+    "a level shelf of land interrupting a declivity (with steep slopes above and below)",
+    "a strong worktable for a carpenter or mechanic",
+    "(law) the seat for judges in a courtroom"
+   ],
+   "candidates": [
+    "park bench",
+    "terrace",
+    "workbench",
+    "judges seat"
+   ],
+   "senses": [
+    "bench.n.01",
+    "terrace.n.02",
+    "workbench.n.01",
+    "bench.n.07"
+   ],
+   "sense_index": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "raw_candidates": [
+    "park bench",
+    "terrace",
+    "workbench",
+    "judges seat"
+   ],
+   "accepted_round": 0
+  },
+  {
+   "name": "bicycle",
+   "definition": "Includes tricycles, unicycles",
+   "candidates": [
+    "road bike",
+    "mountain bike",
+    "tricycle",
+    "unicycle"
+   ],
+   "senses": [
+    "voc_guideline",
+    "voc_guideline",
+    "voc_guideline",
+    "voc_guideline"
+   ],
+   "sense_index": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "raw_candidates": [
+    "road bike",
+    "mountain bike",
+    "tricycle",
+    "unicycle"
+   ],
+   "accepted_round": 0
+  },
+  {
+   "name": "bird",
+   "definition": "All birds",
+   "candidates": [
+    "sparrow",
+    "pigeon",
+    "eagle",
+    "parrot"
+   ],
+   "senses": [
+    "voc_guideline",
+    "voc_guideline",
+    "voc_guideline",
+    "voc_guideline"
+   ],
+   "sense_index": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "raw_candidates": [
+    "sparrow",
+    "pigeon",
+    "eagle",
+    "parrot"
+   ],
+   "accepted_round": 0
+  },
+  {
+   "name": "boat",
+   "definition": "Ships, rowing boats, pedaloes but not jet skis",
+   "candidates": [
+    "ship",
+    "rowboat",
+    "ferry",
+    "sailboat"
+   ],
+   "senses": [
+    "voc_guideline",
+    "voc_guideline",
+    "voc_guideline",
+    "voc_guideline"
+   ],
+   "sense_index": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "raw_candidates": [
+    "ship",
+    "rowboat",
+    "ferry",
+    "sailboat"
+   ],
+   "accepted_round": 0
+  },
+  {
+   "name": "book",
+   "definition": [
+    "a written work or composition that has been published (printed on pages bound together)",
+    "physical objects consisting of a number of pages bound together",
+    "a number of sheets (ticket or stamps etc.) bound together on one edge"
+   ],
+   "candidates": [
+    "novel",
+    "textbook",
+    "hardcover",
+    "stamp booklet"
+   ],
+   "senses": [
+    "book.n.01",
+    "book.n.01",
+    "book.n.02",
+    "book.n.11"
+   ],
+   "sense_index": [
+    1,
+    1,
+    2,
+    3
+   ],
+   "raw_candidates": [
+    "novel",
+    "textbook",
+    "hardcover",
+    "stamp booklet"
+   ],
+   "accepted_round": 0
+  },
+  {
+   "name": "bottle",
+   "definition": "Plastic, glass or feeding bottles",
+   "candidates": [
+    "glass bottle",
+    "plastic bottle",
+    "soda bottle",
+    "water bottle"
+   ],
+   "senses": [
+    "voc_guideline",
+    "voc_guideline",
+    "voc_guideline",
+    "voc_guideline"
+   ],
+   "sense_index": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "raw_candidates": [
+    "glass bottle",
+    "plastic bottle",
+    "soda bottle",
+    "water bottle"
+   ],
+   "accepted_round": 0
+  },
+  {
+   "name": "building",
+   "definition": [
+    "a structure that has a roof and walls and stands more or less permanently in one place"
+   ],
+   "candidates": [
+    "house",
+    "skyscraper",
+    "office",
+    "cottage"
+   ],
+   "senses": [
+    "building.n.01",
+    "building.n.01",
+    "building.n.01",
+    "building.n.01"
+   ],
+   "sense_index": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "raw_candidates": [
+    "house",
+    "skyscraper",
+    "office",
+    "cottage"
+   ],
+   "accepted_round": 0
+  },
+  {
+   "name": "bus",
+   "definition": "Includes minibus but not trams",
+   "candidates": [
+    "coach",
+    "minibus",
+    "school bus",
+    "shuttle"
+   ],
+   "senses": [
+    "voc_guideline",
+    "voc_guideline",
+    "voc_guideline",
+    "voc_guideline"
+   ],
+   "sense_index": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "raw_candidates": [
+    "coach",
+    "minibus",
+    "school bus",
+    "shuttle"
+   ],
+   "accepted_round": 0
+  },
+  {
+   "name": "cabinet",
+   "definition": [
+    "a piece of furniture resembling a cupboard with doors and shelves and drawers; for storage or display",
+    "a storage compartment for clothes and valuables; usually it has a lock",
+    "housing for electronic instruments, as radio or television"
+   ],
+   "candidates": [
+    "cupboard",
+    "sideboard",
+    "locker",
+    "console"
+   ],
+   "senses": [
+    "cabinet.n.01",
+    "cabinet.n.01",
+    "cabinet.n.03",
+    "cabinet.n.04"
+   ],
+   "sense_index": [
+    1,
+    1,
+    2,
+    3
+   ],
+   "raw_candidates": [
+    "cupboard",
+    "sideboard",
+    "locker",
+    "console"
+   ],
+   "accepted_round": 0
+  },
+  {
+   "name": "car",
+   "definition": "Includes cars, vans, large family cars for 6-8 people etc. Excludes go-carts, tractors, emergency vehicles, lorries/trucks etc. Do not label where only the vehicle interior is shown. Include toys that look just like real cars, but not 'cartoony' toys.",
+   "candidates": [
+    "sedan",
+    "van",
+    "coupe",
+    "hatchback"
+   ],
+   "senses": [
+    "voc_guideline",
+    "voc_guideline",
+    "voc_guideline",
+    "voc_guideline"
+   ],
+   "sense_index": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "raw_candidates": [
+    "sedan",
+    "van",
+    "coupe",
+    "hatchback"
+   ],
+   "accepted_round": 0
+  },
+  {
+   "name": "cat",
+   "definition": "Domestic cats (not lions etc.)",
+   "candidates": [
+    "kitten",
+    "tabby",
+    "persian",
+    "siamese"
+   ],
+   "senses": [
+    "voc_guideline",
+    "voc_guideline",
+    "voc_guideline",
+    "voc_guideline"
+   ],
+   "sense_index": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "raw_candidates": [
+    "kitten",
+    "tabby",
+    "persian",
+    "siamese"
+   ],
+   "accepted_round": 0
+  },
+  {
+   "name": "ceiling",
+   "definition": [
+    "the overhead upper surface of a covered space"
+   ],
+   "candidates": [
+    "roof interior",
+    "vault",
+    "cove",
+    "soffit"
+   ],
+   "senses": [
+    "ceiling.n.01",
+    "ceiling.n.01",
+    "ceiling.n.01",
+    "ceiling.n.01"
+   ],
+   "sense_index": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "raw_candidates": [
+    "roof interior",
+    "vault",
+    "cove",
+    "soffit"
+   ],
+   "accepted_round": 0
+  },
+  {
+   "name": "chair",
+   "definition": "Includes armchairs, deckchairs but not stools or benches. Excludes seats in buses, cars etc. Excludes wheelchairs.",
+   "candidates": [
+    "arm chair",
+    "deck chair",
+    "recliner",
+    "office chair"
+   ],
+   "senses": [
+    "voc_guideline",
+    "voc_guideline",
+    "voc_guideline",
+    "voc_guideline"
+   ],
+   "sense_index": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "raw_candidates": [
+    "arm chair",
+    "deck chair",
+    "recliner",
+    "office chair"
+   ],
+   "accepted_round": 1
+  },
+  {
+   "name": "cloth",
+   "definition": [
+    "artifact made by weaving or felting or knitting or crocheting natural or synthetic fibers"
+   ],
+   "candidates": [
+    "fabric",
+    "textile",
+    "linen",
+    "canvas"
+   ],
+   "senses": [
+    "fabric.n.01",
+    "fabric.n.01",
+    "fabric.n.01",
+    "fabric.n.01"
+   ],
+   "sense_index": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "raw_candidates": [
+    "fabric",
+    "textile",
+    "linen",
+    "canvas"
+   ],
+   "accepted_round": 0
+  },
+  {
+   "name": "computer",
+   "definition": [
+    "a machine for performing calculations automatically"
+   ],
+   "candidates": [
+    "desktop",
+    "laptop",
+    "workstation",
+    "mainframe"
+   ],
+   "senses": [
+    "computer.n.01",
+    "computer.n.01",
+    "computer.n.01",
+    "computer.n.01"
+   ],
+   "sense_index": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "raw_candidates": [
+    "desktop",
+    "laptop",
+    "workstation",
+    "mainframe"
+   ],
+   "accepted_round": 0
+  },
+  {
+   "name": "cow",
+   "definition": "All cows",
+   "candidates": [
+    "bull",
+    "calf",
+    "heifer",
+    "steer"
+   ],
+   "senses": [
+    "voc_guideline",
+    "voc_guideline",
+    "voc_guideline",
+    "voc_guideline"
+   ],
+   "sense_index": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "raw_candidates": [
+    "bull",
+    "calf",
+    "heifer",
+    "steer"
+   ],
+   "accepted_round": 0
+  },
+  {
+   "name": "cup",
+   "definition": [
+    "a small open container usually used for drinking; usually has a handle",
+    "cup-shaped plant organ",
+    "a punch served in a pitcher instead of a punch bowl",
+    "the hole (or metal container in the hole) on a golf green"
+   ],
+   "candidates": [
+    "mug",
+    "calyx",
+    "punch",
+    "golf hole"
+   ],
+   "senses": [
+    "cup.n.01",
+    "cup.n.05",
+    "cup.n.06",
+    "cup.n.07"
+   ],
+   "sense_index": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "raw_candidates": [
+    "mug",
+    "calyx",
+    "punch",
+    "golf hole"
+   ],
+   "accepted_round": 0
+  },
+  {
+   "name": "curtain",
+   "definition": [
+    "hanging cloth used as a blind (especially for a window)",
+    "any barrier to communication or vision"
+   ],
+   "candidates": [
+    "drape",
+    "blind",
+    "veil",
+    "screen"
+   ],
+   "senses": [
+    "curtain.n.01",
+    "curtain.n.01",
+    "curtain.n.02",
+    "curtain.n.02"
+   ],
+   "sense_index": [
+    1,
+    1,
+    2,
+    2
+   ],
+   "raw_candidates": [
+    "drape",
+    "blind",
+    "veil",
+    "screen"
+   ],
+   "accepted_round": 2
+  },
+  {
+   "name": "dog",
+   "definition": "Domestic dogs (not wolves etc.)",
+   "candidates": [
+    "puppy",
+    "terrier",
+    "retriever",
+    "hound"
+   ],
+   "senses": [
+    "voc_guideline",
+    "voc_guideline",
+    "voc_guideline",
+    "voc_guideline"
+   ],
+   "sense_index": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "raw_candidates": [
+    "puppy",
+    "terrier",
+    "retriever",
+    "hound"
+   ],
+   "accepted_round": 0
+  },
+  {
+   "name": "door",
+   "definition": [
+    "a swinging or sliding barrier that will close the entrance to a room or building or vehicle",
+    "the entrance (the space in a wall) through which you enter or leave a room or building; the space that a door can close",
+    "a structure where people live or work (usually ordered along a street or road)",
+    "a room that is entered via a door"
+   ],
+   "candidates": [
+    "gate",
+    "doorway",
+    "residence",
+    "chamber"
+   ],
+   "senses": [
+    "door.n.01",
+    "doorway.n.01",
+    "door.n.04",
+    "door.n.05"
+   ],
+   "sense_index": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "raw_candidates": [
+    "gate",
+    "doorway",
+    "residence",
+    "chamber"
+   ],
+   "accepted_round": 0
+  },
+  {
+   "name": "fence",
+   "definition": [
+    "a barrier that serves to enclose an area"
+   ],
+   "candidates": [
+    "picket fence",
+    "railing",
+    "wire fence",
+    "hedge"
+   ],
+   "senses": [
+    "fence.n.01",
+    "fence.n.01",
+    "fence.n.01",
+    "fence.n.01"
+   ],
+   "sense_index": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "raw_candidates": [
+    "picket fence",
+    "railing",
+    "wire fence",
+    "hedge"
+   ],
+   "accepted_round": 0
+  },
+  {
+   "name": "floor",
+   "definition": [
+    "the inside lower horizontal surface (as of a room, hallway, tent, or other structure)",
+    "a structure consisting of a room or set of rooms at a single position along a vertical scale",
+    "the ground on which people and animals move about",
+    "the bottom surface of any lake or other body of water"
+   ],
+   "candidates": [
+    "flooring",
+    "story",
+    "terrain",
+    "lake bed"
+   ],
+   "senses": [
+    "floor.n.01",
+    "floor.n.02",
+    "floor.n.04",
+    "floor.n.05"
+   ],
+   "sense_index": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "raw_candidates": [
+    "flooring",
+    "story",
+    "terrain",
+    "lake bed"
+   ],
+   "accepted_round": 1
+  },
+  {
+   "name": "flower",
+   "definition": [
+    "a plant cultivated for its blooms or blossoms",
+    "reproductive organ of angiosperm plants especially one having showy or colorful parts"
+   ],
+   "candidates": [
+    "rose",
+    "tulip",
+    "blossom",
+    "petal"
+   ],
+   "senses": [
+    "flower.n.01",
+    "flower.n.01",
+    "flower.n.02",
+    "flower.n.02"
+   ],
+   "sense_index": [
+    1,
+    1,
+    2,
+    2
+   ],
+   "raw_candidates": [
+    "rose",
+    "tulip",
+    "blossom",
+    "petal"
+   ],
+   "accepted_round": 0
+  },
+  {
+   "name": "food",
+   "definition": [
+    "any substance that can be metabolized by an animal to give energy and build tissue",
+    "any solid substance (as opposed to liquid) that is used as a source of nourishment"
+   ],
+   "candidates": [
+    "meal",
+    "nutrition",
+    "bread",
+    "fruit"
+   ],
+   "senses": [
+    "food.n.01",
+    "food.n.01",
+    "food.n.02",
+    "food.n.02"
+   ],
+   "sense_index": [
+    1,
+    1,
+    2,
+    2
+   ],
+   "raw_candidates": [
+    "meal",
+    "nutrition",
+    "bread",
+    "fruit"
+   ],
+   "accepted_round": 0
+  },
+  {
+   "name": "grass",
+   "definition": [
+    "narrow-leaved green herbage: grown as lawns; used as pasture for grazing animals; cut and dried as hay",
+    "bulky food like grass or hay for browsing or grazing horses or cattle",
+    "street names for marijuana"
+   ],
+   "candidates": [
+    "lawn",
+    "turf",
+    "hay",
+    "cannabis"
+   ],
+   "senses": [
+    "grass.n.01",
+    "grass.n.01",
+    "eatage.n.01",
+    "pot.n.09"
+   ],
+   "sense_index": [
+    1,
+    1,
+    2,
+    3
+   ],
+   "raw_candidates": [
+    "lawn",
+    "turf",
+    "hay",
+    "cannabis"
+   ],
+   "accepted_round": 0
+  },
+  {
+   "name": "ground",
+   "definition": [
+    "the solid part of the earth's surface",
+    "the loose soft material that makes up a large part of the land surface",
+    "a position to be won or defended in battle (or as if in battle)",
+    "material in the top layer of the surface of the earth in which plants can grow (especially with reference to its quality or use)"
+   ],
+   "candidates": [
+    "earth",
+    "soil",
+    "battlefield",
+    "dirt"
+   ],
+   "senses": [
+    "land.n.04",
+    "earth.n.02",
+    "ground.n.05",
+    "land.n.02"
+   ],
+   "sense_index": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "raw_candidates": [
+    "earth",
+    "soil",
+    "battlefield",
+    "dirt"
+   ],
+   "accepted_round": 0
+  },
+  {
+   "name": "horse",
+   "definition": "Includes ponies, donkeys, mules etc.",
+   "candidates": [
+    "pony",
+    "donkey",
+    "mule",
+    "stallion"
+   ],
+   "senses": [
+    "voc_guideline",
+    "voc_guideline",
+    "voc_guideline",
+    "voc_guideline"
+   ],
+   "sense_index": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "raw_candidates": [
+    "pony",
+    "donkey",
+    "mule",
+    "stallion"
+   ],
+   "accepted_round": 0
+  },
+  {
+   "name": "keyboard",
+   "definition": [
+    "device consisting of a set of keys on a piano or organ or typewriter or typesetting machine or computer or the like",
+    "holder consisting of an arrangement of hooks on which keys or locks can be hung"
+   ],
+   "candidates": [
+    "piano keys",
+    "computer keyboard",
+    "key rack",
+    "hook board"
+   ],
+   "senses": [
+    "keyboard.n.01",
+    "keyboard.n.01",
+    "keyboard.n.02",
+    "keyboard.n.02"
+   ],
+   "sense_index": [
+    1,
+    1,
+    2,
+    2
+   ],
+   "raw_candidates": [
+    "piano keys",
+    "computer keyboard",
+    "key rack",
+    "hook board"
+   ],
+   "accepted_round": 0
+  },
+  {
+   "name": "light",
+   "definition": [
+    "(physics) electromagnetic radiation that can produce a visual sensation",
+    "any device serving as a source of illumination",
+    "an illuminated area",
+    "a device for lighting or igniting fuel or charges or fires"
+   ],
+   "candidates": [
+    "beam",
+    "lamp",
+    "glow",
+    "lighter"
+   ],
+   "senses": [
+    "light.n.01",
+    "light.n.02",
+    "light.n.05",
+    "lighter.n.02"
+   ],
+   "sense_index": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "raw_candidates": [
+    "beam",
+    "lamp",
+    "glow",
+    "lighter"
+   ],
+   "accepted_round": 0
+  },
+  {
+   "name": "motorbike",
+   "definition": "Includes mopeds, scooters, sidecars",
+   "candidates": [
+    "motorcycle",
+    "moped",
+    "scooter",
+    "sidecar"
+   ],
+   "senses": [
+    "voc_guideline",
+    "voc_guideline",
+    "voc_guideline",
+    "voc_guideline"
+   ],
+   "sense_index": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "raw_candidates": [
+    "motorcycle",
+    "moped",
+    "scooter",
+    "sidecar"
+   ],
+   "accepted_round": 0
+  },
+  {
+   "name": "mountain",
+   "definition": [
+    "a land mass that projects well above its surroundings; higher than a hill"
+   ],
+   "candidates": [
+    "peak",
+    "summit",
+    "range",
+    "hill"
+   ],
+   "senses": [
+    "mountain.n.01",
+    "mountain.n.01",
+    "mountain.n.01",
+    "mountain.n.01"
+   ],
+   "sense_index": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "raw_candidates": [
+    "peak",
+    "summit",
+    "range",
+    "hill"
+   ],
+   "accepted_round": 0
+  },
+  {
+   "name": "mouse",
+   "definition": [
+    "any of numerous small rodents typically resembling diminutive rats having pointed snouts and small ears on elongated bodies with slender usually hairless tails",
+    "a hand-operated electronic device that controls the coordinates of a cursor on your computer screen as you move it around on a pad; on the bottom of the device is a ball that rolls on the surface of the pad"
+   ],
+   "candidates": [
+    "rodent",
+    "field mouse",
+    "computer mouse",
+    "track pad"
+   ],
+   "senses": [
+    "mouse.n.01",
+    "mouse.n.01",
+    "mouse.n.04",
+    "mouse.n.04"
+   ],
+   "sense_index": [
+    1,
+    1,
+    2,
+    2
+   ],
+   "raw_candidates": [
+    "rodent",
+    "field mouse",
+    "computer mouse",
+    "track pad"
+   ],
+   "accepted_round": 1
+  },
+  {
+   "name": "person",
+   "definition": "Includes babies, faces (i.e. truncated people)",
+   "candidates": [
+    "human",
+    "baby",
+    "face",
+    "adult"
+   ],
+   "senses": [
+    "voc_guideline",
+    "voc_guideline",
+    "voc_guideline",
+    "voc_guideline"
+   ],
+   "sense_index": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "raw_candidates": [
+    "human",
+    "baby",
+    "face",
+    "adult"
+   ],
+   "accepted_round": 0
+  },
+  {
+   "name": "plate",
+   "definition": [
+    "(baseball) base consisting of a rubber slab where the batter stands; it must be touched by a base runner in order to score",
+    "a sheet of metal or wood or glass or plastic",
+    "a full-page illustration (usually on slick paper)",
+    "dish on which food is served or from which food is eaten"
+   ],
+   "candidates": [
+    "home plate",
+    "metal sheet",
+    "illustration",
+    "dinner plate"
+   ],
+   "senses": [
+    "home_plate.n.01",
+    "plate.n.02",
+    "plate.n.03",
+    "plate.n.04"
+   ],
+   "sense_index": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "raw_candidates": [
+    "home plate",
+    "metal sheet",
+    "illustration",
+    "dinner plate"
+   ],
+   "accepted_round": 0
+  },
+  {
+   "name": "platform",
+   "definition": [
+    "a raised horizontal surface",
+    "the combination of a particular computer and a particular operating system",
+    "any military structure or vehicle bearing weapons",
+    "a woman's shoe with a very high thick sole"
+   ],
+   "candidates": [
+    "dais",
+    "os",
+    "turret",
+    "wedge shoe"
+   ],
+   "senses": [
+    "platform.n.01",
+    "platform.n.03",
+    "platform.n.04",
+    "chopine.n.01"
+   ],
+   "sense_index": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "raw_candidates": [
+    "dais",
+    "os",
+    "turret",
+    "wedge shoe"
+   ],
+   "accepted_round": 0
+  },
+  {
+   "name": "pottedplant",
+   "definition": "Indoor plants excluding flowers in vases, or outdoor plants clearly in a pot.",
+   "candidates": [
+    "houseplant",
+    "bonsai",
+    "fern",
+    "cactus"
+   ],
+   "senses": [
+    "voc_guideline",
+    "voc_guideline",
+    "voc_guideline",
+    "voc_guideline"
+   ],
+   "sense_index": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "raw_candidates": [
+    "houseplant",
+    "bonsai",
+    "fern",
+    "cactus"
+   ],
+   "accepted_round": 0
+  },
+  {
+   "name": "road",
+   "definition": [
+    "an open way (generally public) for travel or transportation"
+   ],
+   "candidates": [
+    "highway",
+    "street",
+    "avenue",
+    "pathway"
+   ],
+   "senses": [
+    "road.n.01",
+    "road.n.01",
+    "road.n.01",
+    "road.n.01"
+   ],
+   "sense_index": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "raw_candidates": [
+    "highway",
+    "street",
+    "avenue",
+    "pathway"
+   ],
+   "accepted_round": 0
+  },
+  {
+   "name": "rock",
+   "definition": [
+    "a lump or mass of hard consolidated mineral matter",
+    "material consisting of the aggregate of minerals like those making up the Earth's crust",
+    "hard bright-colored stick candy (typically flavored with peppermint)"
+   ],
+   "candidates": [
+    "boulder",
+    "pebble",
+    "stone",
+    "candy"
+   ],
+   "senses": [
+    "rock.n.01",
+    "rock.n.01",
+    "rock.n.02",
+    "rock_candy.n.01"
+   ],
+   "sense_index": [
+    1,
+    1,
+    2,
+    3
+   ],
+   "raw_candidates": [
+    "boulder",
+    "pebble",
+    "stone",
+    "candy"
+   ],
+   "accepted_round": 0
+  },
+  {
+   "name": "sheep",
+   "definition": "Sheep, not goats",
+   "candidates": [
+    "lamb",
+    "ewe",
+    "ram",
+    "flock"
+   ],
+   "senses": [
+    "voc_guideline",
+    "voc_guideline",
+    "voc_guideline",
+    "voc_guideline"
+   ],
+   "sense_index": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "raw_candidates": [
+    "lamb",
+    "ewe",
+    "ram",
+    "flock"
+   ],
+   "accepted_round": 0
+  },
+  {
+   "name": "shelves",
+   "definition": [
+    "a support that consists of a horizontal surface for holding objects",
+    "a projecting ridge on a mountain or submerged under water"
+   ],
+   "candidates": [
+    "bookshelf",
+    "rack",
+    "ledge",
+    "reef"
+   ],
+   "senses": [
+    "shelf.n.01",
+    "shelf.n.01",
+    "ledge.n.01",
+    "ledge.n.01"
+   ],
+   "sense_index": [
+    1,
+    1,
+    2,
+    2
+   ],
+   "raw_candidates": [
+    "bookshelf",
+    "rack",
+    "ledge",
+    "reef"
+   ],
+   "accepted_round": 0
+  },
+  {
+   "name": "sidewalk",
+   "definition": [
+    "walk consisting of a paved area for pedestrians; usually beside a street or roadway"
+   ],
+   "candidates": [
+    "pavement",
+    "footpath",
+    "walkway",
+    "curb"
+   ],
+   "senses": [
+    "sidewalk.n.01",
+    "sidewalk.n.01",
+    "sidewalk.n.01",
+    "sidewalk.n.01"
+   ],
+   "sense_index": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "raw_candidates": [
+    "pavement",
+    "footpath",
+    "walkway",
+    "curb"
+   ],
+   "accepted_round": 0
+  },
+  {
+   "name": "sign",
+   "definition": [
+    "structure displaying a board on which advertisements can be posted",
+    "(astrology) one of 12 equal areas into which the zodiac is divided"
+   ],
+   "candidates": [
+    "billboard",
+    "poster",
+    "zodiac",
+    "constellation"
+   ],
+   "senses": [
+    "signboard.n.01",
+    "signboard.n.01",
+    "sign_of_the_zodiac.n.01",
+    "sign_of_the_zodiac.n.01"
+   ],
+   "sense_index": [
+    1,
+    1,
+    2,
+    2
+   ],
+   "raw_candidates": [
+    "billboard",
+    "poster",
+    "zodiac",
+    "constellation"
+   ],
+   "accepted_round": 0
+  },
+  {
+   "name": "sky",
+   "definition": [
+    "the atmosphere and outer space as viewed from the earth"
+   ],
+   "candidates": [
+    "atmosphere",
+    "heavens",
+    "blue sky",
+    "cloud cover"
+   ],
+   "senses": [
+    "sky.n.01",
+    "sky.n.01",
+    "sky.n.01",
+    "sky.n.01"
+   ],
+   "sense_index": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "raw_candidates": [
+    "atmosphere",
+    "heavens",
+    "blue sky",
+    "cloud cover"
+   ],
+   "accepted_round": 1
+  },
+  {
+   "name": "snow",
+   "definition": [
+    "precipitation falling from clouds in the form of ice crystals",
+    "a layer of snowflakes (white crystals of frozen water) covering the ground",
+    "street names for cocaine"
+   ],
+   "candidates": [
+    "snowflake",
+    "flurry",
+    "snowdrift",
+    "cocaine"
+   ],
+   "senses": [
+    "snow.n.01",
+    "snow.n.01",
+    "snow.n.02",
+    "coke.n.03"
+   ],
+   "sense_index": [
+    1,
+    1,
+    2,
+    3
+   ],
+   "raw_candidates": [
+    "snowflake",
+    "flurry",
+    "snowdrift",
+    "cocaine"
+   ],
+   "accepted_round": 0
+  },
+  {
+   "name": "sofa",
+   "definition": "Excludes sofas made up as sofa-beds",
+   "candidates": [
+    "couch",
+    "loveseat",
+    "settee",
+    "divan"
+   ],
+   "senses": [
+    "voc_guideline",
+    "voc_guideline",
+    "voc_guideline",
+    "voc_guideline"
+   ],
+   "sense_index": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "raw_candidates": [
+    "couch",
+    "loveseat",
+    "settee",
+    "divan"
+   ],
+   "accepted_round": 0
+  },
+  {
+   "name": "table",
+   "definition": [
+    "a piece of furniture having a smooth flat top that is usually supported by one or more vertical legs",
+    "a piece of furniture with tableware for a meal laid out on it",
+    "flat tableland with steep edges",
+    "food or meals in general"
+   ],
+   "candidates": [
+    "desk",
+    "dining table",
+    "mesa",
+    "banquet"
+   ],
+   "senses": [
+    "table.n.02",
+    "table.n.03",
+    "mesa.n.01",
+    "board.n.04"
+   ],
+   "sense_index": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "raw_candidates": [
+    "desk",
+    "dining table",
+    "mesa",
+    "banquet"
+   ],
+   "accepted_round": 0
+  },
+  {
+   "name": "track",
+   "definition": [
+    "a line or route along which something travels or moves",
+    "a pair of parallel rails providing a runway for wheels",
+    "a course over which races are run",
+    "(computer science) one of the circular magnetic paths on a magnetic disk that serve as a guide for writing and reading data"
+   ],
+   "candidates": [
+    "path",
+    "rail",
+    "racetrack",
+    "disk sector"
+   ],
+   "senses": [
+    "path.n.04",
+    "track.n.03",
+    "racetrack.n.01",
+    "track.n.07"
+   ],
+   "sense_index": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "raw_candidates": [
+    "path",
+    "rail",
+    "racetrack",
+    "disk sector"
+   ],
+   "accepted_round": 0
+  },
+  {
+   "name": "train",
+   "definition": "Includes train carriages, excludes trams",
+   "candidates": [
+    "locomotive",
+    "railcar",
+    "subway",
+    "freight train"
+   ],
+   "senses": [
+    "voc_guideline",
+    "voc_guideline",
+    "voc_guideline",
+    "voc_guideline"
+   ],
+   "sense_index": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "raw_candidates": [
+    "locomotive",
+    "railcar",
+    "subway",
+    "freight train"
+   ],
+   "accepted_round": 0
+  },
+  {
+   "name": "tree",
+   "definition": [
+    "a tall perennial woody plant having a main trunk and branches forming a distinct elevated crown; includes both gymnosperms and angiosperms"
+   ],
+   "candidates": [
+    "oak",
+    "pine",
+    "sapling",
+    "conifer"
+   ],
+   "senses": [
+    "tree.n.01",
+    "tree.n.01",
+    "tree.n.01",
+    "tree.n.01"
+   ],
+   "sense_index": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "raw_candidates": [
+    "oak",
+    "pine",
+    "sapling",
+    "conifer"
+   ],
+   "accepted_round": 0
+  },
+  {
+   "name": "truck",
+   "definition": [
+    "an automotive vehicle suitable for hauling",
+    "a handcart that has a frame with two low wheels and a ledge at the bottom and handles at the top; used to move crates or other heavy objects"
+   ],
+   "candidates": [
+    "lorry",
+    "pickup",
+    "dolly",
+    "hand truck"
+   ],
+   "senses": [
+    "truck.n.01",
+    "truck.n.01",
+    "hand_truck.n.01",
+    "hand_truck.n.01"
+   ],
+   "sense_index": [
+    1,
+    1,
+    2,
+    2
+   ],
+   "raw_candidates": [
+    "lorry",
+    "pickup",
+    "dolly",
+    "hand truck"
+   ],
+   "accepted_round": 1
+  },
+  {
+   "name": "tvmonitor",
+   "definition": "Standalone screens (not laptops), not advertising displays",
+   "candidates": [
+    "television",
+    "monitor",
+    "video display",
+    "flat panel"
+   ],
+   "senses": [
+    "voc_guideline",
+    "voc_guideline",
+    "voc_guideline",
+    "voc_guideline"
+   ],
+   "sense_index": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "raw_candidates": [
+    "television",
+    "monitor",
+    "video display",
+    "flat panel"
+   ],
+   "accepted_round": 1
+  },
+  {
+   "name": "wall",
+   "definition": [
+    "an architectural partition with a height and length greater than its thickness; used to divide or enclose an area or to support another structure",
+    "anything that suggests a wall in structure or function or effect",
+    "(anatomy) a layer (a lining or membrane) that encloses a structure",
+    "a vertical (or almost vertical) smooth rock face (as of a cave or mountain)"
+   ],
+   "candidates": [
+    "partition",
+    "barrier",
+    "membrane",
+    "cliff"
+   ],
+   "senses": [
+    "wall.n.01",
+    "wall.n.02",
+    "wall.n.03",
+    "wall.n.05"
+   ],
+   "sense_index": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "raw_candidates": [
+    "partition",
+    "barrier",
+    "membrane",
+    "cliff"
+   ],
+   "accepted_round": 0
+  },
+  {
+   "name": "water",
+   "definition": [
+    "binary compound that occurs at room temperature as a clear colorless odorless tasteless liquid; freezes into ice below 0 degrees centigrade and boils above 100 degrees centigrade; widely used as a solvent",
+    "the part of the earth's surface covered with water (such as a river or lake or ocean)",
+    "once thought to be one of four elements composing the universe (Empedocles)",
+    "a facility that provides a source of water"
+   ],
+   "candidates": [
+    "liquid",
+    "ocean",
+    "element",
+    "fountain"
+   ],
+   "senses": [
+    "water.n.01",
+    "body_of_water.n.01",
+    "water.n.03",
+    "water_system.n.02"
+   ],
+   "sense_index": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "raw_candidates": [
+    "liquid",
+    "ocean",
+    "element",
+    "fountain"
+   ],
+   "accepted_round": 0
+  },
+  {
+   "name": "window",
+   "definition": [
+    "a framework of wood or metal that contains a glass windowpane and is built into a wall or roof to admit light or air",
+    "a transparent opening in a vehicle that allow vision out of the sides or back; usually is capable of being opened",
+    "a transparent panel (as of an envelope) inserted in an otherwise opaque material",
+    "an opening that resembles a window in appearance or function"
+   ],
+   "candidates": [
+    "pane",
+    "windshield",
+    "envelope window",
+    "aperture"
+   ],
+   "senses": [
+    "window.n.01",
+    "window.n.02",
+    "window.n.03",
+    "window.n.04"
+   ],
+   "sense_index": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "raw_candidates": [
+    "pane",
+    "windshield",
+    "envelope window",
+    "aperture"
+   ],
+   "accepted_round": 0
+  },
+  {
+   "name": "wood",
+   "definition": [
+    "the hard fibrous lignified substance under the bark of trees",
+    "any wind instrument other than the brass instruments",
+    "a golf club with a long shaft used to hit long shots; originally made with a wooden head"
+   ],
+   "candidates": [
+    "lumber",
+    "timber",
+    "flute",
+    "golf club"
+   ],
+   "senses": [
+    "wood.n.01",
+    "wood.n.01",
+    "woodwind.n.01",
+    "wood.n.08"
+   ],
+   "sense_index": [
+    1,
+    1,
+    2,
+    3
+   ],
+   "raw_candidates": [
+    "lumber",
+    "timber",
+    "flute",
+    "golf club"
+   ],
+   "accepted_round": 0
+  }
+ ]
+}

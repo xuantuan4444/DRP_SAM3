@@ -1,0 +1,353 @@
+{
+ "dataset": "voc2012",
+ "source": "PASCAL VOC2012 Annotation Guidelines, https://www.robots.ox.ac.uk/~vgg/projects/pascal/VOC/voc2012/guidelines.html",
+ "model": "gemini-3.1-flash-lite",
+ "created": "2026-11-12T23:22:24+07:00",
+ "context_file": "context_voc2012.json",
+ "context_sha256": "36bed445242036157841df4a293f717cbc736c962db6091d92113bdd1b23dab5",
+ "n_candidates": 4,
+ "max_words": 2,
+ "n_api_calls": 1,
+ "classes": [
+  {
+   "name": "aeroplane",
+   "definition": "Includes gliders but not hang gliders or helicopters",
+   "candidates": [
+    "jet",
+    "glider",
+    "airliner",
+    "biplane"
+   ],
+   "raw_candidates": [
+    "jet",
+    "glider",
+    "airliner",
+    "biplane"
+   ],
+   "accepted_round": 0
+  },
+  {
+   "name": "bicycle",
+   "definition": "Includes tricycles, unicycles",
+   "candidates": [
+    "tricycle",
+    "unicycle",
+    "mountain bike",
+    "road bike"
+   ],
+   "raw_candidates": [
+    "tricycle",
+    "unicycle",
+    "mountain bike",
+    "road bike"
+   ],
+   "accepted_round": 0
+  },
+  {
+   "name": "bird",
+   "definition": "All birds",
+   "candidates": [
+    "pigeon",
+    "eagle",
+    "sparrow",
+    "parrot"
+   ],
+   "raw_candidates": [
+    "pigeon",
+    "eagle",
+    "sparrow",
+    "parrot"
+   ],
+   "accepted_round": 0
+  },
+  {
+   "name": "boat",
+   "definition": "Ships, rowing boats, pedaloes but not jet skis",
+   "candidates": [
+    "ship",
+    "rowboat",
+    "pedalo",
+    "sailboat"
+   ],
+   "raw_candidates": [
+    "ship",
+    "rowboat",
+    "pedalo",
+    "sailboat"
+   ],
+   "accepted_round": 0
+  },
+  {
+   "name": "bottle",
+   "definition": "Plastic, glass or feeding bottles",
+   "candidates": [
+    "glass bottle",
+    "plastic bottle",
+    "feeding bottle",
+    "beverage container"
+   ],
+   "raw_candidates": [
+    "glass bottle",
+    "plastic bottle",
+    "feeding bottle",
+    "beverage container"
+   ],
+   "accepted_round": 0
+  },
+  {
+   "name": "bus",
+   "definition": "Includes minibus but not trams",
+   "candidates": [
+    "minibus",
+    "coach",
+    "schoolbus",
+    "shuttle"
+   ],
+   "raw_candidates": [
+    "minibus",
+    "coach",
+    "schoolbus",
+    "shuttle"
+   ],
+   "accepted_round": 0
+  },
+  {
+   "name": "car",
+   "definition": "Includes cars, vans, large family cars for 6-8 people etc. Excludes go-carts, tractors, emergency vehicles, lorries/trucks etc. Do not label where only the vehicle interior is shown. Include toys that look just like real cars, but not 'cartoony' toys.",
+   "candidates": [
+    "van",
+    "sedan",
+    "coupe",
+    "hatchback"
+   ],
+   "raw_candidates": [
+    "van",
+    "sedan",
+    "coupe",
+    "hatchback"
+   ],
+   "accepted_round": 0
+  },
+  {
+   "name": "cat",
+   "definition": "Domestic cats (not lions etc.)",
+   "candidates": [
+    "kitten",
+    "tabby",
+    "feline",
+    "housecat"
+   ],
+   "raw_candidates": [
+    "kitten",
+    "tabby",
+    "feline",
+    "housecat"
+   ],
+   "accepted_round": 0
+  },
+  {
+   "name": "chair",
+   "definition": "Includes armchairs, deckchairs but not stools or benches. Excludes seats in buses, cars etc. Excludes wheelchairs.",
+   "candidates": [
+    "armchair",
+    "deckchair",
+    "recliner",
+    "seat"
+   ],
+   "raw_candidates": [
+    "armchair",
+    "deckchair",
+    "recliner",
+    "seat"
+   ],
+   "accepted_round": 0
+  },
+  {
+   "name": "cow",
+   "definition": "All cows",
+   "candidates": [
+    "bull",
+    "calf",
+    "heifer",
+    "cattle"
+   ],
+   "raw_candidates": [
+    "bull",
+    "calf",
+    "heifer",
+    "cattle"
+   ],
+   "accepted_round": 0
+  },
+  {
+   "name": "diningtable",
+   "definition": "Only tables for eating at. Not coffee tables, desks, side tables or picnic benches",
+   "candidates": [
+    "dinner table",
+    "kitchen table",
+    "wood table",
+    "round table"
+   ],
+   "raw_candidates": [
+    "dinner table",
+    "kitchen table",
+    "wood table",
+    "round table"
+   ],
+   "accepted_round": 0
+  },
+  {
+   "name": "dog",
+   "definition": "Domestic dogs (not wolves etc.)",
+   "candidates": [
+    "puppy",
+    "hound",
+    "terrier",
+    "canine"
+   ],
+   "raw_candidates": [
+    "puppy",
+    "hound",
+    "terrier",
+    "canine"
+   ],
+   "accepted_round": 0
+  },
+  {
+   "name": "horse",
+   "definition": "Includes ponies, donkeys, mules etc.",
+   "candidates": [
+    "pony",
+    "donkey",
+    "mule",
+    "stallion"
+   ],
+   "raw_candidates": [
+    "pony",
+    "donkey",
+    "mule",
+    "stallion"
+   ],
+   "accepted_round": 0
+  },
+  {
+   "name": "motorbike",
+   "definition": "Includes mopeds, scooters, sidecars",
+   "candidates": [
+    "moped",
+    "scooter",
+    "motorcycle",
+    "dirtbike"
+   ],
+   "raw_candidates": [
+    "moped",
+    "scooter",
+    "motorcycle",
+    "dirtbike"
+   ],
+   "accepted_round": 0
+  },
+  {
+   "name": "person",
+   "definition": "Includes babies, faces (i.e. truncated people)",
+   "candidates": [
+    "human",
+    "baby",
+    "adult",
+    "face"
+   ],
+   "raw_candidates": [
+    "human",
+    "baby",
+    "adult",
+    "face"
+   ],
+   "accepted_round": 0
+  },
+  {
+   "name": "pottedplant",
+   "definition": "Indoor plants excluding flowers in vases, or outdoor plants clearly in a pot.",
+   "candidates": [
+    "houseplant",
+    "potted shrub",
+    "indoor plant",
+    "potted fern"
+   ],
+   "raw_candidates": [
+    "houseplant",
+    "potted shrub",
+    "indoor plant",
+    "potted fern"
+   ],
+   "accepted_round": 0
+  },
+  {
+   "name": "sheep",
+   "definition": "Sheep, not goats",
+   "candidates": [
+    "lamb",
+    "ewe",
+    "ram",
+    "flock"
+   ],
+   "raw_candidates": [
+    "lamb",
+    "ewe",
+    "ram",
+    "flock"
+   ],
+   "accepted_round": 0
+  },
+  {
+   "name": "sofa",
+   "definition": "Excludes sofas made up as sofa-beds",
+   "candidates": [
+    "couch",
+    "loveseat",
+    "divan",
+    "settee"
+   ],
+   "raw_candidates": [
+    "couch",
+    "loveseat",
+    "divan",
+    "settee"
+   ],
+   "accepted_round": 0
+  },
+  {
+   "name": "train",
+   "definition": "Includes train carriages, excludes trams",
+   "candidates": [
+    "locomotive",
+    "railcar",
+    "subway",
+    "freight train"
+   ],
+   "raw_candidates": [
+    "locomotive",
+    "railcar",
+    "subway",
+    "freight train"
+   ],
+   "accepted_round": 0
+  },
+  {
+   "name": "tvmonitor",
+   "definition": "Standalone screens (not laptops), not advertising displays",
+   "candidates": [
+    "television",
+    "widescreen",
+    "flatpanel",
+    "display"
+   ],
+   "raw_candidates": [
+    "television",
+    "widescreen",
+    "flatpanel",
+    "display"
+   ],
+   "accepted_round": 0
+  }
+ ]
+}
